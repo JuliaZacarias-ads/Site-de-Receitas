@@ -1,0 +1,110 @@
+/* ====== CONFIGURAÇÕES GERAIS ====== */
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #F8F8F8; /* fundo cinza claro */
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* ====== CONTEÚDO PRINCIPAL ====== */
+main {
+    max-width: 900px;
+    margin: 60px auto;
+    background: #fff; /* fundo branco */
+    border-radius: 18px; /* cantos arredondados */
+    padding: 40px;
+    box-shadow: 
+        0 0 40px rgba(0, 0, 0, 0.04),  /* sombra difusa */
+        6px 0 12px rgba(0, 0, 0, 0.06), /* lateral direita */
+        -6px 0 12px rgba(0, 0, 0, 0.03); /* lateral esquerda */
+    text-align: center;
+}
+
+/* ====== TÍTULO PRINCIPAL ====== */
+main h1 {
+    font-size: 2.2rem;
+    color: #FF6B00;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+/* ====== IMAGEM ====== */
+.imagem-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.imagem-container img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+}
+
+.imagem-container img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.25);
+}
+
+/* ====== TÍTULOS SECUNDÁRIOS ====== */
+.ingredientes-titulo,
+.preparo-titulo {
+    color: #FF6B00;
+    font-weight: 700;
+    margin-top: 40px;
+    margin-bottom: 15px;
+    font-size: 1.4rem;
+    border-bottom: 3px solid #FF9800;
+    display: inline-block;
+    padding-bottom: 5px;
+    width: 100%;
+    text-align: left;
+}
+
+/* ====== LISTAS ====== */
+ul,
+ol {
+    text-align: left;
+    margin-left: 25px;
+    line-height: 1.8;
+}
+
+ul li,
+ol li {
+    margin-bottom: 8px;
+    font-size: 1rem;
+    color: #444;
+}
+
+ul li::marker,
+ol li::marker {
+    color: #FF6B00;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #3c763d; /* verde completo */
+    color: #fff;
+    width: 100%;
+    padding: 20px 0;
+    text-align: center;
+    font-size: 1rem;
+    letter-spacing: 0.3px;
+    margin-top: 40px;
+}
+
+/* ====== RESPONSIVO ====== */
+@media (max-width: 768px) {
+    main {
+        padding: 25px;
+        margin: 30px 15px;
+    }
+
+    .imagem-container img {
+        max-width: 100%;
+    }
+}
+ 
